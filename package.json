@@ -1,0 +1,35 @@
+{
+  "name": "bluray",
+  "type": "module",
+  "private": true,
+  "module": "server.ts",
+  "scripts": {
+    "dev": "rollup -c -w",
+    "build": "rollup -c",
+    "start": "bun server.ts"
+  },
+  "browserslist": [
+    "ie 11"
+  ],
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "@babel/preset-typescript": "^7.28.5",
+    "@rollup/plugin-babel": "^7.0.0",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@types/bun": "latest",
+    "core-js": "^3.49.0",
+    "rollup": "^4.60.1",
+    "rollup-plugin-copy": "^3.5.0"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@elysiajs/static": "^1.4.9",
+    "elysia": "^1.4.28",
+    "linkedom": "^0.18.12",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
